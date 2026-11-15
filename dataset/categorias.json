@@ -1,0 +1,578 @@
+{
+  "version": 1,
+  "updatedAt": "2026-11-28",
+  "categories": [
+    {
+      "id": "notebooks_corporativos",
+      "name": "Notebooks Corporativos",
+      "description": "Notebooks para equipes de desenvolvimento de software (TI / Hardware).",
+      "icon": "laptop",
+      "color": "#3F51B5",
+      "criteria": [
+        {
+          "id": "c1",
+          "name": "Desempenho (CPU/RAM)",
+          "type": "BENEFIT",
+          "unit": "pontos",
+          "description": "Score em benchmarks de processamento"
+        },
+        {
+          "id": "c2",
+          "name": "Preço de aquisição",
+          "type": "COST",
+          "unit": "R$",
+          "description": "Valor total de compra"
+        },
+        {
+          "id": "c3",
+          "name": "Autonomia de bateria",
+          "type": "BENEFIT",
+          "unit": "horas",
+          "description": "Uso contínuo longe da tomada"
+        },
+        {
+          "id": "c4",
+          "name": "Peso / portabilidade",
+          "type": "COST",
+          "unit": "kg",
+          "description": "Massa total do equipamento"
+        },
+        {
+          "id": "c5",
+          "name": "Qualidade de construção",
+          "type": "BENEFIT",
+          "unit": "nota 1-10",
+          "description": "Chassi, tela e teclado"
+        }
+      ],
+      "products": [
+        {
+          "id": "nb_a",
+          "name": "Notebook A",
+          "model": "Titan W16 Workstation",
+          "manufacturer": "Orbis Computing",
+          "description": "Estação de trabalho com foco em altíssimo desempenho de processamento.",
+          "imageUrl": "https://raw.githubusercontent.com/migpbor/compareai-pdm/main/dataset-images/nb_a.png",
+          "values": {
+            "c1": 9800,
+            "c2": 14500,
+            "c3": 6,
+            "c4": 2.4,
+            "c5": 8
+          }
+        },
+        {
+          "id": "nb_b",
+          "name": "Notebook B",
+          "model": "Aero X14 Ultrabook",
+          "manufacturer": "Lumen Devices",
+          "description": "Ultrabook premium com foco em ultraportabilidade e bateria.",
+          "imageUrl": "https://raw.githubusercontent.com/migpbor/compareai-pdm/main/dataset-images/nb_b.png",
+          "values": {
+            "c1": 7200,
+            "c2": 11800,
+            "c3": 16,
+            "c4": 1.1,
+            "c5": 9
+          }
+        },
+        {
+          "id": "nb_c",
+          "name": "Notebook C",
+          "model": "Vector 15 Plus",
+          "manufacturer": "Kora Tech",
+          "description": "Opção de custo-benefício intermediário.",
+          "imageUrl": "https://raw.githubusercontent.com/migpbor/compareai-pdm/main/dataset-images/nb_c.png",
+          "values": {
+            "c1": 6500,
+            "c2": 6200,
+            "c3": 9,
+            "c4": 1.7,
+            "c5": 6
+          }
+        },
+        {
+          "id": "nb_d",
+          "name": "Notebook D",
+          "model": "Bastion R15 Rugged",
+          "manufacturer": "Ferro Systems",
+          "description": "Construção robusta e tela de alta resolução.",
+          "imageUrl": "https://raw.githubusercontent.com/migpbor/compareai-pdm/main/dataset-images/nb_d.png",
+          "values": {
+            "c1": 7800,
+            "c2": 10400,
+            "c3": 10,
+            "c4": 2.1,
+            "c5": 9
+          }
+        }
+      ],
+      "pairwiseMatrix": [
+        [
+          1.0,
+          2,
+          3,
+          4,
+          3
+        ],
+        [
+          0.5,
+          1.0,
+          2,
+          3,
+          2
+        ],
+        [
+          0.3333333333,
+          0.5,
+          1.0,
+          2,
+          1
+        ],
+        [
+          0.25,
+          0.3333333333,
+          0.5,
+          1.0,
+          0.5
+        ],
+        [
+          0.3333333333,
+          0.5,
+          1.0,
+          2.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "smartphones_premium",
+      "name": "Smartphones Premium",
+      "description": "Smartphones de topo de linha (Tecnologia / Consumo).",
+      "icon": "smartphone",
+      "color": "#00897B",
+      "criteria": [
+        {
+          "id": "c1",
+          "name": "Desempenho (Geekbench)",
+          "type": "BENEFIT",
+          "unit": "pontos",
+          "description": "Score multi-core no Geekbench"
+        },
+        {
+          "id": "c2",
+          "name": "Preço de venda",
+          "type": "COST",
+          "unit": "R$",
+          "description": "Preço de lançamento"
+        },
+        {
+          "id": "c3",
+          "name": "Qualidade das câmeras",
+          "type": "BENEFIT",
+          "unit": "nota 1-10",
+          "description": "Avaliação do conjunto de câmeras"
+        },
+        {
+          "id": "c4",
+          "name": "Autonomia de bateria",
+          "type": "BENEFIT",
+          "unit": "mAh",
+          "description": "Capacidade da bateria"
+        },
+        {
+          "id": "c5",
+          "name": "Armazenamento interno",
+          "type": "BENEFIT",
+          "unit": "GB",
+          "description": "Memória interna"
+        }
+      ],
+      "products": [
+        {
+          "id": "sp_a",
+          "name": "Smartphone A",
+          "model": "Nova Ultra 5",
+          "manufacturer": "Aster Mobile",
+          "description": "Flagship com o processador mais rápido da linha.",
+          "imageUrl": "https://raw.githubusercontent.com/migpbor/compareai-pdm/main/dataset-images/sp_a.png",
+          "values": {
+            "c1": 2900,
+            "c2": 8999,
+            "c3": 9,
+            "c4": 4700,
+            "c5": 512
+          }
+        },
+        {
+          "id": "sp_b",
+          "name": "Smartphone B",
+          "model": "Lens Pro 12",
+          "manufacturer": "Prisma",
+          "description": "Foco em fotografia, com câmera de 200 MP e zoom óptico.",
+          "imageUrl": "https://raw.githubusercontent.com/migpbor/compareai-pdm/main/dataset-images/sp_b.png",
+          "values": {
+            "c1": 2400,
+            "c2": 7499,
+            "c3": 10,
+            "c4": 4500,
+            "c5": 256
+          }
+        },
+        {
+          "id": "sp_c",
+          "name": "Smartphone C",
+          "model": "Vita 8",
+          "manufacturer": "Quanta Phones",
+          "description": "Custo-benefício com bom equilíbrio geral.",
+          "imageUrl": "https://raw.githubusercontent.com/migpbor/compareai-pdm/main/dataset-images/sp_c.png",
+          "values": {
+            "c1": 1700,
+            "c2": 2799,
+            "c3": 7,
+            "c4": 5000,
+            "c5": 256
+          }
+        },
+        {
+          "id": "sp_d",
+          "name": "Smartphone D",
+          "model": "Endure Max",
+          "manufacturer": "Voltis",
+          "description": "Bateria gigante para dois dias de uso.",
+          "imageUrl": "https://raw.githubusercontent.com/migpbor/compareai-pdm/main/dataset-images/sp_d.png",
+          "values": {
+            "c1": 1500,
+            "c2": 2299,
+            "c3": 6,
+            "c4": 6500,
+            "c5": 128
+          }
+        }
+      ],
+      "pairwiseMatrix": [
+        [
+          1.0,
+          0.5,
+          1,
+          2,
+          3
+        ],
+        [
+          2.0,
+          1.0,
+          2,
+          3,
+          4
+        ],
+        [
+          1.0,
+          0.5,
+          1.0,
+          2,
+          3
+        ],
+        [
+          0.5,
+          0.3333333333,
+          0.5,
+          1.0,
+          2
+        ],
+        [
+          0.3333333333,
+          0.25,
+          0.3333333333,
+          0.5,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "veiculos_eletricos",
+      "name": "Veículos Elétricos",
+      "description": "Veículos elétricos e híbridos de entrada (Automobilístico / ESG).",
+      "icon": "car",
+      "color": "#43A047",
+      "criteria": [
+        {
+          "id": "c1",
+          "name": "Autonomia elétrica",
+          "type": "BENEFIT",
+          "unit": "km",
+          "description": "Alcance com carga completa"
+        },
+        {
+          "id": "c2",
+          "name": "Preço de aquisição",
+          "type": "COST",
+          "unit": "R$",
+          "description": "Preço sugerido"
+        },
+        {
+          "id": "c3",
+          "name": "Tempo de carga rápida",
+          "type": "COST",
+          "unit": "min (20-80%)",
+          "description": "Tempo para ir de 20% a 80%"
+        },
+        {
+          "id": "c4",
+          "name": "Seguro anual",
+          "type": "COST",
+          "unit": "R$",
+          "description": "Custo médio do seguro por ano"
+        },
+        {
+          "id": "c5",
+          "name": "Pacote de segurança ADAS",
+          "type": "BENEFIT",
+          "unit": "nota 1-10",
+          "description": "Assistências à condução"
+        }
+      ],
+      "products": [
+        {
+          "id": "ve_a",
+          "name": "Veículo Elétrico A",
+          "model": "Volt S",
+          "manufacturer": "Arco Motors",
+          "description": "Sedã elétrico com bom alcance e acabamento.",
+          "imageUrl": "https://raw.githubusercontent.com/migpbor/compareai-pdm/main/dataset-images/ve_a.png",
+          "values": {
+            "c1": 420,
+            "c2": 239900,
+            "c3": 32,
+            "c4": 9800,
+            "c5": 8
+          }
+        },
+        {
+          "id": "ve_b",
+          "name": "Veículo Elétrico B",
+          "model": "City E",
+          "manufacturer": "Pampa Auto",
+          "description": "Compacto urbano, o mais barato da categoria.",
+          "imageUrl": "https://raw.githubusercontent.com/migpbor/compareai-pdm/main/dataset-images/ve_b.png",
+          "values": {
+            "c1": 310,
+            "c2": 159900,
+            "c3": 40,
+            "c4": 7200,
+            "c5": 6
+          }
+        },
+        {
+          "id": "ve_c",
+          "name": "Veículo Híbrido C",
+          "model": "Duo H",
+          "manufacturer": "Serra Veículos",
+          "description": "Híbrido plug-in: motor a combustão estende a autonomia.",
+          "imageUrl": "https://raw.githubusercontent.com/migpbor/compareai-pdm/main/dataset-images/ve_c.png",
+          "values": {
+            "c1": 680,
+            "c2": 189900,
+            "c3": 55,
+            "c4": 8100,
+            "c5": 7
+          }
+        },
+        {
+          "id": "ve_d",
+          "name": "Veículo Elétrico D",
+          "model": "Horizon GT",
+          "manufacturer": "Nexo Mobility",
+          "description": "SUV elétrico premium com o pacote ADAS mais completo.",
+          "imageUrl": "https://raw.githubusercontent.com/migpbor/compareai-pdm/main/dataset-images/ve_d.png",
+          "values": {
+            "c1": 520,
+            "c2": 299900,
+            "c3": 25,
+            "c4": 12500,
+            "c5": 9
+          }
+        }
+      ],
+      "pairwiseMatrix": [
+        [
+          1.0,
+          1,
+          3,
+          4,
+          2
+        ],
+        [
+          1.0,
+          1.0,
+          3,
+          3,
+          2
+        ],
+        [
+          0.3333333333,
+          0.3333333333,
+          1.0,
+          2,
+          0.5
+        ],
+        [
+          0.25,
+          0.3333333333,
+          0.5,
+          1.0,
+          0.3333333333
+        ],
+        [
+          0.5,
+          0.5,
+          2.0,
+          3.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "provedores_nuvem",
+      "name": "Provedores de Nuvem",
+      "description": "Serviços de infraestrutura em nuvem (B2B).",
+      "icon": "cloud",
+      "color": "#FB8C00",
+      "criteria": [
+        {
+          "id": "c1",
+          "name": "Custo da instância padrão",
+          "type": "COST",
+          "unit": "USD/hora",
+          "description": "Instância de uso geral, 4 vCPU"
+        },
+        {
+          "id": "c2",
+          "name": "Disponibilidade (SLA)",
+          "type": "BENEFIT",
+          "unit": "% uptime",
+          "description": "Disponibilidade garantida em contrato"
+        },
+        {
+          "id": "c3",
+          "name": "Latência média de rede",
+          "type": "COST",
+          "unit": "ms",
+          "description": "Latência até São Paulo"
+        },
+        {
+          "id": "c4",
+          "name": "Ecossistema / suporte",
+          "type": "BENEFIT",
+          "unit": "nota 1-10",
+          "description": "Serviços gerenciados e suporte"
+        },
+        {
+          "id": "c5",
+          "name": "Desempenho de I/O de disco",
+          "type": "BENEFIT",
+          "unit": "IOPS",
+          "description": "IOPS do disco padrão"
+        }
+      ],
+      "products": [
+        {
+          "id": "cl_a",
+          "name": "Provedor A",
+          "model": "Nimbus Compute",
+          "manufacturer": "Nimbus Cloud",
+          "description": "O maior ecossistema de serviços gerenciados.",
+          "imageUrl": "https://raw.githubusercontent.com/migpbor/compareai-pdm/main/dataset-images/cl_a.png",
+          "values": {
+            "c1": 0.096,
+            "c2": 99.99,
+            "c3": 18,
+            "c4": 10,
+            "c5": 16000
+          }
+        },
+        {
+          "id": "cl_b",
+          "name": "Provedor B",
+          "model": "Stratus VM",
+          "manufacturer": "Stratus",
+          "description": "Forte integração com ferramentas corporativas.",
+          "imageUrl": "https://raw.githubusercontent.com/migpbor/compareai-pdm/main/dataset-images/cl_b.png",
+          "values": {
+            "c1": 0.09,
+            "c2": 99.95,
+            "c3": 22,
+            "c4": 9,
+            "c5": 12000
+          }
+        },
+        {
+          "id": "cl_c",
+          "name": "Provedor C",
+          "model": "Cirrus Engine",
+          "manufacturer": "Cirrus",
+          "description": "Rede global de baixa latência.",
+          "imageUrl": "https://raw.githubusercontent.com/migpbor/compareai-pdm/main/dataset-images/cl_c.png",
+          "values": {
+            "c1": 0.085,
+            "c2": 99.99,
+            "c3": 15,
+            "c4": 8,
+            "c5": 15000
+          }
+        },
+        {
+          "id": "cl_d",
+          "name": "Provedor D",
+          "model": "Cumulus Bare",
+          "manufacturer": "Cumulus",
+          "description": "O menor preço por hora e o disco mais rápido.",
+          "imageUrl": "https://raw.githubusercontent.com/migpbor/compareai-pdm/main/dataset-images/cl_d.png",
+          "values": {
+            "c1": 0.07,
+            "c2": 99.9,
+            "c3": 28,
+            "c4": 6,
+            "c5": 20000
+          }
+        }
+      ],
+      "pairwiseMatrix": [
+        [
+          1.0,
+          2,
+          3,
+          2,
+          3
+        ],
+        [
+          0.5,
+          1.0,
+          2,
+          1,
+          2
+        ],
+        [
+          0.3333333333,
+          0.5,
+          1.0,
+          0.5,
+          1
+        ],
+        [
+          0.5,
+          1.0,
+          2.0,
+          1.0,
+          2
+        ],
+        [
+          0.3333333333,
+          0.5,
+          1.0,
+          0.5,
+          1.0
+        ]
+      ]
+    }
+  ]
+}
