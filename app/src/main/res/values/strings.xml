@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CompareAI</string>
+    <string name="app_tagline">Decisão multicritério AHP-TOPSIS</string>
+    <string name="back">Voltar</string>
+    <string name="retry">Tentar de novo</string>
+    <string name="continue_action">Continuar</string>
+    <string name="loading">Carregando…</string>
+    <string name="categories_subtitle">Escolha o que você quer comparar</string>
+    <plurals name="products_count">
+        <item quantity="one">%d produto</item>
+        <item quantity="other">%d produtos</item>
+    </plurals>
+    <plurals name="criteria_count">
+        <item quantity="one">%d critério</item>
+        <item quantity="other">%d critérios</item>
+    </plurals>
+    <string name="categories_empty">Não foi possível carregar as categorias.</string>
+    <string name="offline_banner">Offline: mostrando dados salvos de %1$s</string>
+    <string name="offline_banner_bundled">Offline: mostrando os dados que vêm no app (%1$s)</string>
+    <string name="refresh">Atualizar</string>
+
+    <string name="products_title">Produtos</string>
+    <string name="start_evaluation">Iniciar avaliação</string>
+    <string name="product_detail_title">Detalhes do produto</string>
+    <string name="product_manufacturer">Fabricante: %1$s</string>
+    <string name="product_model">Modelo: %1$s</string>
+    <string name="product_specs">Características avaliadas</string>
+    <string name="benefit">Benefício</string>
+    <string name="cost">Custo</string>
+    <string name="product_photo">Foto de %1$s</string>
+
+    <string name="ahp_title">Pesos dos critérios (AHP)</string>
+    <string name="ahp_instructions">Para cada par, arraste para o lado do critério mais importante.</string>
+    <string name="ahp_restore">Restaurar sugestão</string>
+    <string name="cr_value">RC = %1$s</string>
+    <string name="ahp_consistent">Consistente</string>
+    <string name="ahp_inconsistent">Inconsistente: revise os julgamentos</string>
+    <string name="ahp_hint">Sugestão: em \"%1$s × %2$s\", use \"%3$s\".</string>
+    <string name="ahp_apply_hint">Aplicar sugestão</string>
+    <string name="ahp_blocked">O avanço fica bloqueado enquanto RC &gt; 0,10.</string>
+    <string name="saaty_equal">Igual importância</string>
+    <string name="saaty_more">%1$s: %2$s (%3$d×)</string>
+    <string name="saaty_1">igual</string>
+    <string name="saaty_2">entre igual e moderada</string>
+    <string name="saaty_3">moderada</string>
+    <string name="saaty_4">entre moderada e forte</string>
+    <string name="saaty_5">forte</string>
+    <string name="saaty_6">entre forte e muito forte</string>
+    <string name="saaty_7">muito forte</string>
+    <string name="saaty_8">entre muito forte e extrema</string>
+    <string name="saaty_9">extrema</string>
+
+    <string name="scores_title">Valores dos produtos</string>
+    <string name="scores_instructions">Confira ou ajuste o valor de cada produto em cada critério.</string>
+    <string name="scores_invalid">Informe um número maior ou igual a zero</string>
+
+    <string name="summary_title">Resumo</string>
+    <string name="summary_weights">Pesos (AHP)</string>
+    <string name="summary_matrix">Matriz de decisão</string>
+    <string name="summary_edit">Editar</string>
+    <string name="process_topsis">Processar TOPSIS</string>
+    <string name="processing">Processando…</string>
+
+    <string name="ranking_title">Ranking</string>
+    <string name="ranking_winner">Melhor opção</string>
+    <string name="ranking_position">%1$dº</string>
+    <string name="ranking_metrics">d⁺ %1$s · d⁻ %2$s</string>
+    <string name="ranking_weights_used">Pesos usados</string>
+    <string name="see_analysis">Ver análise</string>
+    <string name="new_evaluation">Nova avaliação</string>
+    <string name="winner_star">Vencedor</string>
+
+    <string name="analysis_title">Análise detalhada</string>
+    <string name="analysis_closeness">Coeficiente de proximidade (C*)</string>
+    <string name="analysis_weights">Pesos dos critérios</string>
+    <string name="analysis_weighted_matrix">Matriz normalizada ponderada (V)</string>
+    <string name="analysis_ideal_positive">A⁺ (ideal)</string>
+    <string name="analysis_ideal_negative">A⁻ (anti-ideal)</string>
+    <string name="analysis_methods">Média geométrica × normalização de colunas</string>
+    <string name="analysis_methods_note">O app usa a média geométrica. A normalização de colunas aparece só para comparação.</string>
+    <string name="analysis_gm">Geom.</string>
+    <string name="analysis_cn">Colunas</string>
+    <string name="analysis_consistency">λmax %1$s · IC %2$s · RC %3$s</string>
+</resources>
