@@ -16,4 +16,4 @@ dependencyResolutionManagement {
 
 rootProject.name = "CompareAI"
 
-include(":domain", ":data")
+include(":app", ":domain", ":data")
