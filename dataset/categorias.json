@@ -48,7 +48,7 @@
       "products": [
         {
           "id": "nb_a",
-          "name": "Notebook A",
+          "name": "Notebook A (TESTE)",
           "model": "Titan W16 Workstation",
           "manufacturer": "Orbis Computing",
           "description": "Estação de trabalho com foco em altíssimo desempenho de processamento.",
